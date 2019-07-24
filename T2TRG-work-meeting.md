@@ -4,6 +4,6 @@ Location: IETF hotel, Montreal. Room: Sainte-Catherine
 
 Live notes: https://etherpad.tools.ietf.org/p/notes-irtf-105-t2trg-side-meeting
 
-Remote Jitsi: https://meet.jit.si/t2trg-work-meeting-07-2019
+Remote: https://ietf.webex.com/ietf/j.php?MTID=m7ee8ffb871b87bf8c2d9c3a7288a701d
 
 Focus: IoT connectivity ("L3") and firewall issues/microisolation/jails
